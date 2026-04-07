@@ -1,0 +1,17 @@
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\bin\Debug\net9.0\Infrastructure.deps.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\bin\Debug\net9.0\Infrastructure.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\bin\Debug\net9.0\Infrastructure.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\bin\Debug\net9.0\Application.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\bin\Debug\net9.0\Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\bin\Debug\net9.0\Application.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\bin\Debug\net9.0\Domain.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastructure.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\refint\Infrastructure.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\Infrastructure.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Infrastructure\obj\Debug\net9.0\ref\Infrastructure.dll

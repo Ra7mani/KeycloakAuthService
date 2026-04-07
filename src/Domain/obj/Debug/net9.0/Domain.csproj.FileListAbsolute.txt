@@ -1,0 +1,11 @@
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\bin\Debug\net9.0\Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\KeycloakAuthService\src\Domain\obj\Debug\net9.0\ref\Domain.dll

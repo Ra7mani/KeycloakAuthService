@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LBpJXpXm1rs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vectus\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
+    "C:\\Users\\vectus\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

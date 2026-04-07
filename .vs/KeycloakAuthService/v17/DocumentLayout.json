@@ -1,0 +1,559 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|solutionrelative:src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|solutionrelative:src\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\domain\\domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\api\\api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|solutionrelative:src\\api\\api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|solutionrelative:src\\api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|solutionrelative:src\\api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\infrastructure\\keycloak\\keycloaktokenvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\keycloak\\keycloaktokenvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\infrastructure\\keycloak\\keycloaksettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\keycloak\\keycloaksettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\infrastructure\\keycloak\\keycloakregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\keycloak\\keycloakregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\infrastructure\\keycloak\\keycloakloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\keycloak\\keycloakloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\infrastructure\\keycloak\\keycloakauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EFF992-A965-466C-AD30-455EBB039D42}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\keycloak\\keycloakauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\domain\\interfaces\\itokenvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\interfaces\\itokenvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\domain\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C022C84-E549-4410-9DE4-008662A3F44C}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\validators\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\validators\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\validators\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\validators\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\usecases\\validatetokenusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\usecases\\validatetokenusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\usecases\\registerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\usecases\\registerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\usecases\\loginusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\usecases\\loginusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\interfaces\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\interfaces\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\interfaces\\iregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\interfaces\\iregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\dtos\\tokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\tokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\dtos\\authuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\authuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\application\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9906CD6A-E5E8-4D43-B2A9-BF001A5F198E}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\keycloakauthservice\\src\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{49121DCD-AEDD-4686-B54F-99D950DEF369}|src\\API\\API.csproj|solutionrelative:src\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Domain\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Domain",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "src\\Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Domain.csproj",
+              "RelativeToolTip": "src\\Domain\\Domain.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T11:41:03.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Application",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "src\\Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Application.csproj",
+              "RelativeToolTip": "src\\Application\\Application.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T11:40:57.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:06:17.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KeycloakTokenValidator.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakTokenValidator.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Keycloak\\KeycloakTokenValidator.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakTokenValidator.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Keycloak\\KeycloakTokenValidator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:05:21.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KeycloakSettings.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakSettings.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Keycloak\\KeycloakSettings.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakSettings.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Keycloak\\KeycloakSettings.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:04:49.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\API\\appsettings.json",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\appsettings.json",
+              "RelativeToolTip": "src\\API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T00:55:45.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\API\\Program.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\Program.cs",
+              "RelativeToolTip": "src\\API\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:46:03.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "src\\API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:07:15.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "API",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\API.csproj",
+              "RelativeDocumentMoniker": "src\\API\\API.csproj",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\API.csproj",
+              "RelativeToolTip": "src\\API\\API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T10:47:53.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KeycloakRegistrationService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakRegistrationService.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Keycloak\\KeycloakRegistrationService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakRegistrationService.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Keycloak\\KeycloakRegistrationService.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAcwCEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:04:22.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KeycloakLoginService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakLoginService.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Keycloak\\KeycloakLoginService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakLoginService.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Keycloak\\KeycloakLoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:03:28.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T22:35:14.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KeycloakAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakAuthService.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Keycloak\\KeycloakAuthService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Infrastructure\\Keycloak\\KeycloakAuthService.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Keycloak\\KeycloakAuthService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:03:00.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITokenValidator.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Interfaces\\ITokenValidator.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\ITokenValidator.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Interfaces\\ITokenValidator.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\ITokenValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:01:52.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\AppUser.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Entities\\AppUser.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:01:19.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Common\\Result.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Common\\Result.cs",
+              "RelativeToolTip": "src\\Domain\\Common\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:00:47.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Validators\\RegisterRequestValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Validators\\RegisterRequestValidator.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Validators\\RegisterRequestValidator.cs",
+              "RelativeToolTip": "src\\Application\\Validators\\RegisterRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:00:23.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Validators\\LoginRequestValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Validators\\LoginRequestValidator.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Validators\\LoginRequestValidator.cs",
+              "RelativeToolTip": "src\\Application\\Validators\\LoginRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:00:12.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "src\\Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:59:00.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Interfaces\\ILoginService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Interfaces\\ILoginService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Interfaces\\ILoginService.cs",
+              "RelativeToolTip": "src\\Application\\Interfaces\\ILoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:59:10.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\UseCases\\LoginUseCase.cs",
+              "RelativeDocumentMoniker": "src\\Application\\UseCases\\LoginUseCase.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\UseCases\\LoginUseCase.cs",
+              "RelativeToolTip": "src\\Application\\UseCases\\LoginUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:56:00.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\UseCases\\RegisterUseCase.cs",
+              "RelativeDocumentMoniker": "src\\Application\\UseCases\\RegisterUseCase.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\UseCases\\RegisterUseCase.cs",
+              "RelativeToolTip": "src\\Application\\UseCases\\RegisterUseCase.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:56:35.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ValidateTokenUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\UseCases\\ValidateTokenUseCase.cs",
+              "RelativeDocumentMoniker": "src\\Application\\UseCases\\ValidateTokenUseCase.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\UseCases\\ValidateTokenUseCase.cs",
+              "RelativeToolTip": "src\\Application\\UseCases\\ValidateTokenUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:57:01.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T22:35:35.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IRegistrationService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Interfaces\\IRegistrationService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Interfaces\\IRegistrationService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\Interfaces\\IRegistrationService.cs",
+              "RelativeToolTip": "src\\Application\\Interfaces\\IRegistrationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:59:22.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TokenRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\TokenRequestDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\TokenRequestDto.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\TokenRequestDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\TokenRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:58:48.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\RegisterRequestDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:58:23.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:58:01.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\AuthUserDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\AuthUserDto.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\AuthUserDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\AuthUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T00:57:42.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Application\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T22:35:41.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "API.csproj",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\API.csproj",
+              "RelativeDocumentMoniker": "src\\API\\API.csproj",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\API\\API.csproj",
+              "RelativeToolTip": "src\\API\\API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T10:48:25.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\KeycloakAuthService\\src\\Domain\\Class1.cs",
+              "RelativeToolTip": "src\\Domain\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:45:55.55Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
